@@ -1,2 +1,3 @@
 # jungpyo.github.io
-Blog site for jungpyo and publishing from a branch
+- Blog site for jungpyo and publishing from a branch
+- Edit from main page by me 내 사이트
