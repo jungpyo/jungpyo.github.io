@@ -1,6 +1,10 @@
 ---
 layout: default
+title: 블로그 홈
 ---
+
+# 환영합니다!
+Architect 테마가 적용된 서브 블로그입니다.
 
 Text can be **bold**, _italic_, or ~~strikethrough~~.
 
