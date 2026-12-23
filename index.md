@@ -1,10 +1,16 @@
 ---
-layout: default
-title: 블로그 홈
+#
+# By default, content added below the "---" mark will appear in the home page
+# between the top bar and the list of recent posts.
+# To change the home page layout, edit the _layouts/home.html file.
+# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+#
+layout: home
+title: Minima 블로그 홈
 ---
 
 # 환영합니다!
-Architect 테마가 적용된 서브 블로그입니다.
+Minima 테마가 적용된 서브 블로그입니다.
 
 Text can be **bold**, _italic_, or ~~strikethrough~~.
 
