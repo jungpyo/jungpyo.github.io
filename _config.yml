@@ -1,7 +1,7 @@
-remote_theme: pages-themes/architect@v0.2.0
+remote_theme: "jekyll/minima@1e8a445"
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
-title: JP's Architect theme
-description: 환영합니다!. Architect is a theme for GitHub Pages.
+title: JP's Minima theme
+description: 환영합니다!. Minima is a theme for GitHub Pages.
 show_downloads: true
 google_analytics:
