@@ -1,5 +1,5 @@
 ---
-title: 이정표
+title: Jungpyo Lee
 layout: "contact"
 outputs: ["HTML","VCard"]
 ---
